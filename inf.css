@@ -33,6 +33,14 @@ grid-template-columns: 80% 20%;
     height: auto;
   
 }
+.bild2 {
+          width: 700px;
+    height: auto;
+}
+.bild3{
+    height: 350px;
+    width: auto;
+}
 footer{
     background-color: blue;
 }
